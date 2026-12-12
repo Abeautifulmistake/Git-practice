@@ -1,6 +1,6 @@
 ﻿// C# 基础练习：变量、条件、循环、方法
 string name = "Abeautifulmistake";
-int hp = 100;
+int hp = 50;
 bool isReady = true;
 
 Console.WriteLine("C# 基础练习");
